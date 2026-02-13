@@ -1,0 +1,26 @@
+# Dependencias
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Archivos de prueba y coverage
+tests/coverage/
+*.log
+
+# SonarQube
+.scannerwork/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Variables de entorno (si las tienes)
+.env
+.env.local
